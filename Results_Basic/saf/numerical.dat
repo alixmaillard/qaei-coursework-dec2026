@@ -1,0 +1,23 @@
+scenario: Basic SAF
+Total cruise fuel burn per year (kg): 12697239.234
+Total cruise CO2 emission per year (kg): 40123275.981
+Total cruise NOx emission per year (kg): 9.972e+04
+Total cruise nVPM number per year (#): 9106163509330376130560.000
+Total change in global ozone (Tg): 6.02e-04
+Total number of ozone mortalities worldwide: 0.598
+Total number of PM2.5 mortalities worldwide: 0.608
+Total number of ozone and PM2.5 mortalities worldwide: 1.206253
+Climate impact due to CO2 (tCO2e): 40123.276
+Climate impact due to NOx (tCO2e): 3460.139
+Climate impact due to contrails (tCO2e): 188597.647
+Climate impact due to NOx and CO2 (tCO2e): 43583.415
+Fraction of annual flights producing net cooling contrail (%): 9.589
+Fraction of annual flights producing net warming contrail (%): 90.137
+Monetary value of environmental impacts from CO2 (USD): 9067860.37
+Monetary value of environmental impacts from NOx (USD): 781991.50
+Monetary value of environmental impacts from Contrails (USD): 42623068.13
+Monetary value of environmental impacts from Ozone (USD): 10188501.17
+Monetary value of environmental impacts from PM2.5 (USD): 10347476.91
+Climate monetary cost (USD): 52472920.00
+Air quality monetary cost (USD): 20535978.08
+Total monetary cost (USD): 73008898.08
